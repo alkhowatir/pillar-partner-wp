@@ -1,0 +1,45 @@
+# Ignore everything in app/ and LocalWP runtime by default, and whitelist only project-owned source code & docs.
+
+# LocalWP runtime, logs, environment files, and database dumps
+/conf/
+/logs/
+/app/.envrc
+/app/sql/
+*.sql
+*.sql.gz
+*.zip
+*.tar.gz
+*.bak
+*.log
+
+# Secrets and local environment configs
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credential*
+wp-config.php
+
+# WordPress core & wp-content whitelist
+/app/public/*
+!/app/public/wp-content/
+
+/app/public/wp-content/*
+!/app/public/wp-content/themes/
+!/app/public/wp-content/plugins/
+
+# Track ONLY the custom child theme and custom core plugin
+/app/public/wp-content/themes/*
+!/app/public/wp-content/themes/hello-elementor-child/
+
+/app/public/wp-content/plugins/*
+!/app/public/wp-content/plugins/pillar-partners-core/
+
+# OS, IDE, and dependency directories
+.DS_Store
+Thumbs.db
+node_modules/
+vendor/
+.idea/
+.vscode/

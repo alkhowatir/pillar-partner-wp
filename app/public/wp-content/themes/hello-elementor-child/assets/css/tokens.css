@@ -1,0 +1,29 @@
+/* Pillar Partners Brand Identity & Design Tokens (preserves standard 16px root rem scale). */
+:root {
+  --page: #f7faf8;
+  --surface: #d9e7cf;
+  --tint: #eef4ea;
+  --raised: #ffffff;
+  --ink: #004041;
+  --muted: #3d5e5e;
+  --accent: #229c9f;
+  --accent-hover: #198083;
+  --accent-strong: #198083;
+  --accent-text: #ffffff;
+  --line: #c3d6ce;
+  --soft-accent: #229c9f;
+  --card-line: rgb(0 64 65 / .08);
+  --active-line: rgb(34 156 159 / .38);
+  --header-height: 80px;
+  --button-radius: 8px;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --shadow-sm: 0 1px 2px rgb(0 64 65 / .05), 0 3px 10px rgb(0 64 65 / .05);
+  --shadow-md: 0 2px 6px rgb(0 64 65 / .06), 0 16px 36px rgb(0 64 65 / .10);
+}
+
+@media (max-width: 767px) {
+  :root {
+    --header-height: 72px;
+  }
+}

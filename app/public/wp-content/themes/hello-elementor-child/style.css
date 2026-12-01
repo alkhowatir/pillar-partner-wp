@@ -1,0 +1,14 @@
+/*
+Theme Name: Hello Elementor Child
+Theme URI: https://pillarpartners.sa/
+Description: Child theme for Hello Elementor powering Pillar Partners bilingual corporate website.
+Author: Al Khowatir Al jazeera for Digital Services
+Author URI: https://Alkhowatir.store
+Template: hello-elementor
+Version: 1.0.0
+Text Domain: hello-elementor-child
+Requires at least: 6.4
+Requires PHP: 8.1
+*/
+
+/* Design tokens and layout styles live in assets/css/fonts.css, tokens.css, and main.css. */
